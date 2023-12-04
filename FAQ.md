@@ -11,7 +11,7 @@ Yes, of course. You don't even need to say it's based off of Epinephrine, althou
 It's redundant. You can just install the modpack and view all of its files from wherever you've installed it, and it's not a big project so it doesn't need multiple contributors.
 
 ### How can I install Epinephrine?
-
+Go to [this page](https://github.com/Tonytinza/epinephrine/wiki/Installation).
 
 ### I've experienced a bug, where do I report it?
 Report it here on GitHub.
