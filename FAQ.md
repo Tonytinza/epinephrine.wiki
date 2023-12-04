@@ -1,14 +1,14 @@
-Will you add [x] mod to Epinephrine?
+## Will you add [x] mod to Epinephrine?
 I cannot answer that right here, but I can give you guidelines before you open a issue to request an addition. If it has anything to do with world generation, structures, entirely new game mechanics, new blocks/mobs, etc. then it will never be added because this modpack is clientside. If it is clientside, open a issue and request a mod there and I will consider adding it. For shaders and resource packs, they may be added at some point but they will always be disabled by default, because they can significantly downgrade performance.
 
-Will Epinephrine be ported to [x] modloader?
+## Will Epinephrine be ported to [x] modloader?
 If all of the mods have fully functioning ports on that modloader, then yes. However, if they did it would likely already be ported.
 
-Why isn't Epinephrine's source code here?
+## Why isn't Epinephrine's source code here?
 It's redundant. You can just install the modpack and view all of its files from wherever you've installed it, and it's not a big project so it doesn't need multiple contributors.
 
-How can I install Epinephrine?
+## How can I install Epinephrine?
 
 
-I've experienced a bug, where do I report it?
+## I've experienced a bug, where do I report it?
 Report it here on GitHub.
