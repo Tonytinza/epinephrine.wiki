@@ -17,4 +17,4 @@ Go to [this page](https://github.com/Tonytinza/epinephrine/wiki/Installation).
 Report it here on GitHub.
 
 ### How is Epinephrine pronounced?
-eh·puh·neh·fruhn
+eh · puh · neh · fruhn
