@@ -14,7 +14,7 @@ It's redundant. You can just install the modpack and view all of its files from 
 Go to [this page](https://github.com/Tonytinza/epinephrine/wiki/Installation).
 
 ### I've experienced a bug, where do I report it?
-Report it here on GitHub.
+Right here on GitHub.
 
 ### How is Epinephrine pronounced?
 eh · puh · neh · fruhn
