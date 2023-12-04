@@ -4,6 +4,9 @@ I cannot answer that right here, but I can give you guidelines before you open a
 ### Will Epinephrine be ported to [x] modloader?
 If all of the mods have fully functioning ports on that modloader, then yes. However, if they did it would likely already be ported.
 
+### Can I use Epinephrine as a base for my own modpack?
+Yes, of course.
+
 ### Why isn't Epinephrine's source code here?
 It's redundant. You can just install the modpack and view all of its files from wherever you've installed it, and it's not a big project so it doesn't need multiple contributors.
 
