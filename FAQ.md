@@ -4,6 +4,9 @@ I cannot answer that right here, but I can give you guidelines before you open a
 ### Will Epinephrine be ported to [x] modloader?
 If all of the mods have fully functioning ports on that modloader, then yes. However, if they did it would likely already be ported.
 
+### When will Epinephrine be ported to [insert new version of Minecraft here]?
+When all of its mods are ported to the new version.
+
 ### Can I use Epinephrine as a base for my own modpack?
 Yes, of course. You don't even need to say it's based off of Epinephrine, although I would appreciate it.
 
